@@ -1,7 +1,7 @@
 ## 👩‍🎓 Informações do Projeto
 
 - **Plataforma:** Digital Innovation One (DIO)  
-- **Bootcamp:** Bradesco – GenAI & Dados  
+- **Bootcamp:** Bradesco - GenAI, Dados & Cyber  
 - **Tech Educator:** Felipe Aguiar  
 - **Data:** 25/06/2026  
 - **Trilha:** Utilizando Microsoft para escrever consultas SQL
