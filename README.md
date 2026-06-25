@@ -1,10 +1,9 @@
 ## 👩‍🎓 Informações do Projeto
 
-- **Aluna:** Mirian Ajiki Molicawa  
 - **Plataforma:** Digital Innovation One (DIO)  
 - **Bootcamp:** Bradesco – GenAI & Dados  
 - **Tech Educator:** Felipe Aguiar  
-- **Data:** 11/02/2026  
+- **Data:** 25/06/2026  
 - **Trilha:** Utilizando Microsoft para escrever consultas SQL
   
     https://web.dio.me/track/bradesco-genai-dados/course/utilizando-microsoft-copilot-para-escrever-consultas-sql  
@@ -156,7 +155,7 @@ OR NOT EXISTS (
 1. Clone o repositório:
 
 ```bash
-git clone https://github.com/ajikisan/e-cards-sql.git
+git clone https://github.com/adaltonvieira/e-cards-sql.git
 ```
 
 2. Execute os scripts na ordem:
@@ -188,7 +187,7 @@ Este projeto demonstra como o **Microsoft Copilot** pode ser um forte aliado no 
 
 ---
 
-## 👨‍💻 Autora
+## 👨‍💻 Sobre
 
 Projeto desenvolvido para fins educacionais no **Bootcamp DIO**.
 
