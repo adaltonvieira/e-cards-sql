@@ -6,7 +6,7 @@
 - **Data:** 25/06/2026  
 - **Trilha:** Utilizando Microsoft para escrever consultas SQL
   
-    https://web.dio.me/track/bradesco-genai-dados/course/utilizando-microsoft-copilot-para-escrever-consultas-sql  
+    https://web.dio.me/track/bradesco-dados-ciberseguranca-genai  
 
 
 #  Utilizando Microsoft Copilot para escrever consultas SQL
